@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Cakrawala</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#f5f7fb;
+        }
+
+        nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            background:#021b45;
+            padding:20px 80px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            z-index:999;
+        }
+
+        nav h2{
+            color:white;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:25px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+        }
+
+        .hero{
+            height:100vh;
+            background:
+            linear-gradient(rgba(0,40,100,.7),rgba(0,40,100,.7)),
+            url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            align-items:center;
+            padding:0 8%;
+            color:white;
+        }
+
+        .hero-content{
+            max-width:700px;
+        }
+
+        .badge{
+            background:#2563eb;
+            padding:8px 15px;
+            border-radius:20px;
+            font-size:14px;
+        }
+
+        .hero h1{
+            font-size:64px;
+            line-height:1.1;
+            margin:20px 0;
+        }
+
+        .hero p{
+            font-size:18px;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#2563eb;
+            padding:14px 28px;
+            border-radius:10px;
+            text-decoration:none;
+            color:white;
+        }
+
+        .stats{
+            width:90%;
+            margin:-80px auto 80px;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            display:flex;
+            justify-content:space-around;
+            box-shadow:0 10px 30px rgba(0,0,0,.15);
+        }
+
+        .stat{
+            text-align:center;
+        }
+
+        .stat h2{
+            font-size:40px;
+            color:#2563eb;
+        }
+
+        .section-title{
+            text-align:center;
+            font-size:40px;
+            margin-bottom:50px;
+            color:#021b45;
+        }
+
+        .team{
+            padding:80px 5%;
+        }
+
+        .team-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            text-align:center;
+            border-radius:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,.08);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:150px;
+            height:150px;
+            border-radius:50%;
+            object-fit:cover;
+            margin-bottom:15px;
+        }
+
+        .card span{
+            color:#2563eb;
+            font-weight:600;
+        }
+
+        .vision{
+            padding:80px 5%;
+            background:#021b45;
+            color:white;
+        }
+
+        .vision-grid{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+        }
+
+        .box{
+            background:rgba(255,255,255,.08);
+            padding:30px;
+            border-radius:15px;
+        }
+
+        .about{
+            padding:80px 5%;
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:50px;
+            align-items:center;
+        }
+
+        .about img{
+            width:100%;
+            border-radius:20px;
+        }
+
+        footer{
+            background:#021b45;
+            color:white;
+            padding:30px;
+            text-align:center;
+            margin-top:50px;
+        }
+
+        @media(max-width:768px){
+
+            nav{
+                padding:15px;
+                flex-direction:column;
+            }
+
+            nav ul{
+                margin-top:10px;
+                flex-wrap:wrap;
+                justify-content:center;
+            }
+
+            .hero h1{
+                font-size:40px;
+            }
+
+            .stats{
+                flex-direction:column;
+                gap:25px;
+            }
+
+            .vision-grid,
+            .about{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>PT Cakrawala</h2>
+
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#team">Tim</a></li>
+            <li><a href="#visi">Visi Misi</a></li>
+            <li><a href="#about">Tentang</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="badge">SINCE 2010</span>
+
+            <h1>
+                Membangun Indonesia
+                Melalui Teknologi dan
+                SDM Berkualitas
+            </h1>
+
+            <p>
+                PT Cakrawala berkomitmen memberikan
+                solusi digital terbaik untuk Indonesia.
+            </p>
+
+            <a href="#about" class="btn">Pelajari Lebih Lanjut</a>
+
+        </div>
+
+    </section>
+
+    <section class="stats">
+
+        <div class="stat">
+            <h2>500+</h2>
+            <p>Klien Korporat</p>
+        </div>
+
+        <div class="stat">
+            <h2>Rp 2,3 T</h2>
+            <p>Total Proyek</p>
+        </div>
+
+        <div class="stat">
+            <h2>1200+</h2>
+            <p>Karyawan</p>
+        </div>
+
+    </section>
+
+    <section id="team" class="team">
+
+        <h2 class="section-title">Tim Manajemen</h2>
+
+        <div class="team-grid">
+
+            <div class="card">
+                <img src="foto/1.jpeg" alt="Rafly Alif Ramadhan">
+                <h3>Rafly Alif Ramadhan</h3>
+                <span>Direktur Utama</span>
+            </div>
+
+            <div class="card">
+                <img src="foto/2.jpeg" alt="Ahmad Firdaus">
+                <h3>Ahmad Firdaus</h3>
+                <span>Direktur Operasional</span>
+            </div>
+
+            <div class="card">
+                <img src="foto/3.jpeg" alt="Ferdyansyah">
+                <h3>Ferdyansyah</h3>
+                <span>Direktur Teknologi</span>
+            </div>
+
+            <div class="card">
+                <img src="foto/4.jpeg" alt="Muhammad Nabil">
+                <h3>Muhammad Nabil</h3>
+                <span>Direktur Keuangan</span>
+            </div>
+
+            
+
+        </div>
+
+    </section>
+
+    <section id="visi" class="vision">
+
+        <div class="vision-grid">
+
+            <div class="box">
+                <h2>Visi Perusahaan</h2>
+                <br>
+                <p>
+                    Menjadi perusahaan teknologi terdepan yang
+                    memberikan dampak positif bagi Indonesia.
+                </p>
+            </div>
+
+            <div class="box">
+                <h2>Misi Perusahaan</h2>
+                <br>
+                <ul>
+                    <li>Mengembangkan inovasi digital</li>
+                    <li>Meningkatkan kualitas SDM</li>
+                    <li>Membangun bisnis berkelanjutan</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="about" class="about">
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200" alt="Gedung Perusahaan">
+        </div>
+
+        <div>
+            <h2>Tentang Kami</h2>
+            <br>
+            <p>
+                PT Cakrawala berdiri sejak tahun 2010 dan berfokus pada
+                pengembangan teknologi, SDM, serta transformasi digital
+                perusahaan untuk mendukung pertumbuhan bisnis di era modern.
+            </p>
+            <br>
+            <a href="#" class="btn">Selengkapnya</a>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 PT Cakrawala - All Rights Reserved
+    </footer>
+
+</body>
+
+</html>
